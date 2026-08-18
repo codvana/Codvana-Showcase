@@ -207,6 +207,20 @@ Codvana is continuously being developed with new features, improvements, and bus
 
 ---
 
+## 🌐 Connect With Codvana
+
+Follow Codvana across our social platforms:
+
+* **X / Twitter:** [@codvanaofficial](https://x.com/codvanaofficial)
+* **Instagram:** [@codvana](https://instagram.com/codvana)
+* **LinkedIn:** [Codvana](https://linkedin.com/company/codvana)
+* **Facebook:** [Codvana](https://facebook.com/codvana)
+* **YouTube:** [Codvana](https://youtube.com/@codvana)
+* **TikTok:** [@codvanaofficial](https://tiktok.com/@codvanaofficial)
+* **Threads:** [@codvana](https://threads.net/@codvana)
+
+---
+
 ## 🏆 Aptech Vision 2026
 
 Codvana is being developed and showcased as a technology project for **Aptech Vision 2026**.
